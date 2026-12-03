@@ -24,8 +24,10 @@ mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
 `main.ts` (Node 22, standard library only) copies `entry.jpg` to
-`$MAKEFUN_OUTPUT_DIR/entry.jpg`. The image is 1024 by 1024 pixels and
-under 1 MiB, and every run writes the same bytes.
+`$MAKEFUN_OUTPUT_DIR/entry.png`. The image is 1024 by 1024 pixels and
+under 1 MiB, and every run writes the same bytes. Per the competition
+RULES the file may be a PNG or a JPEG, told apart by its first bytes, and
+the name stays `entry.png` either way.
 
 ## License
 

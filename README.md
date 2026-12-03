@@ -1,15 +1,21 @@
 # The World in One Day — Thursday 3 December 2026
 
-A make.fun news-image entry: one image summing up the world news of
-Thursday 3 December 2026, as a newspaper front page.
+[![make.fun · news-image-20261203](https://make.fun/badge/news-image-20261203.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![rank](https://make.fun/badge/news-image-20261203/dazhisun17-oss/news-image-dec3/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
+[![reward](https://make.fun/badge/news-image-20261203/dazhisun17-oss/news-image-dec3/reward.svg)](https://make.fun/bounty/news-image-20261203?utm_source=github&utm_medium=readme&utm_campaign=news-image-20261203)
 
-Lead story: Russian strikes kill at least 24 across Ukraine and damage the
-German embassy in Kyiv, as the US warns the war risks spreading. Also in
-the picture: Warren Buffett dies aged 96; the Pentagon confirms China
-tested a space weapon; Kim Jong Un meets Xi Jinping in Beijing; plus the
-UAE quitting the Sudan peace group, Iran vowing to break the US blockade,
-Nvidia's chief facing the Senate, hackers using AI tools to steal card
-records, and the yen breaking 160 to the dollar.
+A make.fun news-image entry: one image summing up the world news of
+Thursday 3 December 2026, as a 12-panel "World News in Brief" board.
+
+The twelve stories: Kim Jong Un concludes a state visit to Beijing;
+Russian strikes damage Germany's embassy in Kyiv; OSCE ministers meet in
+Switzerland amid the Ukraine deadlock; Germany weighs a €6.7bn space
+defence package; a fatal migrant boat sinking off Mauritania; oil rises
+amid US–Iran tensions; Warren Buffett dies aged 96; global shares rise
+but AI and rate concerns persist; Nvidia's chief testifies before the US
+Senate; the UK benefits portal is restored after a breach; Ford recalls
+over 700,000 vehicles; and the UN marks the International Day of Persons
+with Disabilities.
 
 ## Run
 
@@ -17,8 +23,8 @@ records, and the yen breaking 160 to the dollar.
 mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 ```
 
-`main.ts` (Node 22, standard library only) copies `entry.png` to
-`$MAKEFUN_OUTPUT_DIR/entry.png`. The image is 1024 by 1024 pixels and
+`main.ts` (Node 22, standard library only) copies `entry.jpg` to
+`$MAKEFUN_OUTPUT_DIR/entry.jpg`. The image is 1024 by 1024 pixels and
 under 1 MiB, and every run writes the same bytes.
 
 ## License
